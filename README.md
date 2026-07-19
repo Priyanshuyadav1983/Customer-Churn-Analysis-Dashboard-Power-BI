@@ -93,16 +93,6 @@ The dataset contains customer information from a telecom company, including:
 
 ---
 
-## 📷 Dashboard Preview
-
-> dashboard screenshot here.
-
-
-```
-(https://github.com/Priyanshuyadav1983/Customer-Churn-Analysis-Dashboard-Power-BI/blob/main/Snapshot%20of%20the%20dashboard.png)
-
-
-
 ## 📚 Skills Demonstrated
 
 - Data Cleaning
@@ -113,6 +103,10 @@ The dataset contains customer information from a telecom company, including:
 - Interactive Dashboard Design
 - Business Analysis
 - Data Visualization
+
+### 6.	Screenshots / Demos
+Show what the dashboard looks like.
+Example: ![Dashboard Preview](https://github.com/the-mansi-goel/Ski-dashboard/blob/main/Snapshot%20of%20the%20Dahbaord.png)
 
 
 ⭐ If you found this project helpful, consider giving it a star!
