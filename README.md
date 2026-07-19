@@ -106,7 +106,7 @@ The dataset contains customer information from a telecom company, including:
 
 ### 6.	Screenshots / Demos
 Show what the dashboard looks like.
-Example: ![Dashboard Preview](https://github.com/the-mansi-goel/Ski-dashboard/blob/main/Snapshot%20of%20the%20Dahbaord.png)
+Example: ![Dashboard Preview](https://github.com/Priyanshuyadav1983/Customer-Churn-Analysis-Dashboard-Power-BI/blob/main/Snapshot%20of%20the%20dashboard.png)
 
 
 ⭐ If you found this project helpful, consider giving it a star!
