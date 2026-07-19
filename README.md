@@ -95,12 +95,11 @@ The dataset contains customer information from a telecom company, including:
 
 ## 📷 Dashboard Preview
 
-> Add your dashboard screenshot here.
+> dashboard screenshot here.
 
-Example:
 
 ```
-images/dashboard.png
+(https://github.com/Priyanshuyadav1983/Customer-Churn-Analysis-Dashboard-Power-BI/blob/main/Snapshot%20of%20the%20dashboard.png)
 
 
 
